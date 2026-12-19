@@ -53,7 +53,7 @@
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[AI Support Ticket Triage API](https://github.com/YOUR_GITHUB_USERNAME/ticket-triage-api)** | FastAPI, Pydantic v2, `AsyncOpenAI`, `asyncio` | Async REST service for ticket management and tone-controlled LLM reply drafting; supports concurrent batch drafting via `asyncio.gather()`, strict response masking, `extra="forbid"`, and `502`/`504` upstream error handling. |
+| **[AI Support Ticket Triage API](https://github.com/harshithayaran/ticket-triage-api/tree/main)** | FastAPI, Pydantic v2, `AsyncOpenAI`, `asyncio` | Async REST service for ticket management and tone-controlled LLM reply drafting; supports concurrent batch drafting via `asyncio.gather()`, strict response masking, `extra="forbid"`, and `502`/`504` upstream error handling. |
 | **[AI Candidate-Matching Engine](https://github.com/YOUR_GITHUB_USERNAME/ai-resume-matcher)** | Python, Groq API | Evaluates batches of HR-uploaded resumes against required skill sets, computes match percentages, and ranks top-3 candidates automatically. |
 | **[Prompt Library Execution API](https://github.com/YOUR_GITHUB_USERNAME/prompt-library-api)** | FastAPI, Pydantic v2, `AsyncOpenAI`, `python-dotenv` | Stores reusable system prompt templates and executes them asynchronously against configurable OpenAI-compatible LLM providers with per-request latency tracking and mock-mode testing. |
 
